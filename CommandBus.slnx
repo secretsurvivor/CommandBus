@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/CommandBus.Abstractions/CommandBus.Abstractions.csproj" Id="06437357-2340-4445-91fc-530699f59311" />
+  <Project Path="src/CommandBus.AspNetCore.Abstraction/CommandBus.AspNetCore.Abstraction.csproj" Id="13405787-2581-4a4c-bd2b-c2a8335fcaf7" />
+  <Project Path="src/CommandBus.AspNetCore.Demo/CommandBus.AspNetCore.Demo.csproj" Id="c1e0840a-0f6d-46a0-9ed9-5d36db4b2df2" />
+  <Project Path="src/CommandBus.AspNetCore/CommandBus.AspNetCore.csproj" />
+  <Project Path="src/CommandBus.Client/CommandBus.Client.csproj" Id="3fffeec1-39c9-4941-b2bb-8240431a2bb6" />
+</Solution>

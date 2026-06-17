@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+
+    <IsPackable>true</IsPackable>
+    <ProductName>CommandBus</ProductName>
+    <PackageId>CommandBus.AspNetCore.Abstraction</PackageId>
+    <Version>0.0.1</Version>
+    <Authors>Connor McBrayne</Authors>
+    <Company>secretsurvivor</Company>
+    <Description>Abstractions for building command-line interfaces on ASP.NET Core.</Description>
+    <RepositoryUrl>https://github.com/secretsurvivor/CommandBus</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/secretsurvivor/CommandBus</PackageProjectUrl>
+    <PackageTags>command-line;abstractions;cli;command-pattern;aspnetcore</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CommandBus.Abstractions\CommandBus.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>
